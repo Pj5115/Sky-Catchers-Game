@@ -1,9 +1,10 @@
-# p5.js
+My project is a collection style game called Sky Catchers! I wanted a game that people can play to by time, and get intrigued by each level. Also I see a lot of my peers play games that had different levels and difficulties. So I made a game just for that! I made my game using p5.js. I struggled with debugging specifically using the function timing
 
-This is the Template Repl for p5.js.
 
-p5.js is a JavaScript library for creative coding, with a focus on making coding accessible and inclusive for artists, designers, educators, beginners, and anyone else! p5.js is free and open-source because we believe software, and the tools to learn it, should be accessible to everyone.
 
-[Check out the official docs here](https://p5js.org/reference/).
+
+
+
+
 
 
